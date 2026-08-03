@@ -1,24 +1,24 @@
-# 📰 VerifyIQ – AI-Powered News Verification Platform
+#  VerifyIQ – AI-Powered News Verification Platform
 
 VerifyIQ is a full-stack web application that helps users verify the credibility of news articles using AI-powered analysis. The platform fetches real-time news, analyzes articles using Google Gemini AI, applies rule-based verification, and presents users with a credibility score along with detailed reasoning.
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 🔐 User Registration & Login using JWT Authentication
-- 📰 Fetch latest news using GNews API
-- 🤖 AI-powered news credibility analysis using Google Gemini
-- 📊 Rule-based credibility scoring engine
-- ⭐ Bookmark verified articles
-- 👨‍💼 Admin dashboard for news management
-- 🛡️ Secure REST APIs with Spring Security
-- 💾 Persistent storage using MySQL
-- ⚡ Exception handling with GlobalExceptionHandler
+-  User Registration & Login using JWT Authentication
+-  Fetch latest news using GNews API
+-  AI-powered news credibility analysis using Google Gemini
+-  Rule-based credibility scoring engine
+-  Bookmark verified articles
+-  Admin dashboard for news management
+-  Secure REST APIs with Spring Security
+-  Persistent storage using MySQL
+-  Exception handling with GlobalExceptionHandler
 
 ---
 
-# 🏗️ System Architecture
+#  System Architecture
 
 ```text
                   +------------------+
@@ -50,7 +50,7 @@ VerifyIQ is a full-stack web application that helps users verify the credibility
 
 ---
 
-# 🛠️ Tech Stack
+#  Tech Stack
 
 ### Backend
 
@@ -77,7 +77,7 @@ VerifyIQ is a full-stack web application that helps users verify the credibility
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```
 VerifyIQ
@@ -103,7 +103,7 @@ VerifyIQ
 
 ---
 
-# 🔐 Authentication Flow
+#  Authentication Flow
 
 ```text
 User Login
@@ -127,7 +127,7 @@ Protected APIs
 
 ---
 
-# 🤖 AI Verification Workflow
+#  AI Verification Workflow
 
 ```text
 User Selects News
@@ -156,7 +156,7 @@ Credibility Result Returned
 
 ---
 
-# 📡 REST API Endpoints
+#  REST API Endpoints
 
 ## Authentication
 
@@ -193,7 +193,7 @@ Credibility Result Returned
 
 ---
 
-# 🗄️ Database
+#  Database
 
 ### User
 
@@ -220,7 +220,7 @@ Credibility Result Returned
 
 ---
 
-# 📌 Key Components
+#  Key Components
 
 ## Controllers
 
@@ -260,7 +260,7 @@ Credibility Result Returned
 
 ---
 
-# ✨ Highlights
+#  Highlights
 
 - AI-assisted fake news detection
 - JWT-based authentication
@@ -274,7 +274,7 @@ Credibility Result Returned
 
 ---
 
-# ⚙️ Setup Instructions
+#  Setup Instructions
 
 ## Clone Repository
 
@@ -311,7 +311,7 @@ mvn spring-boot:run
 
 ---
 
-# 🚀 Future Enhancements
+#  Future Enhancements
 
 - Docker Support
 - Redis Caching
@@ -324,13 +324,10 @@ mvn spring-boot:run
 
 ---
 
-# 👩‍💻 Author
+#  Author
 
 **Srushtee Abhijit Patil**
 
 - GitHub: https://github.com/Srushtee1706
-- LinkedIn: *(Add your LinkedIn profile URL here)*
 
----
 
-## ⭐ If you found this project useful, consider giving it a star!
